@@ -1,0 +1,1 @@
+# AI-Produkuj-ce-smartwach-AI-w-dupie-mam-kali-linuxy
